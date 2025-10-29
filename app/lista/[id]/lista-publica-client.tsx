@@ -106,7 +106,7 @@ export function ListaPublicaClient({ userId }: ListaPublicaClientProps) {
                     src={presente.imagem}
                     alt={presente.nome}
                     fill
-                    className="object-cover"
+                    className="object-contain"
                     unoptimized
                   />
                 </div>
